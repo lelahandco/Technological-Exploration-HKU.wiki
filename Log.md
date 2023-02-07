@@ -5,4 +5,5 @@ After going through the assignment and assessing what we wanted to learn in this
 
 ### Links
 * https://plugdata.org/ (To use as part of Pure Data)
-* https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4
+* https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up
+* https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4 (Raspberry Pi audio)

@@ -11,6 +11,8 @@ Delivery of artifact(s)
 # Week one
 After going through the assignment and assessing what we wanted to learn in this class, we found that we share an interest in interactive works that rely on touch. We both wanted to learn how to use the Raspberry Pi to link hardware and (musical) coding languages together.
 
+We sat together and previewed the already existing work (that Hwanhee made). Then we made a MoSCoW and discussed our options for different microcontrollers. Lastly, we configured the GitHub, so we can both use it.
+
 ## MoSCoW
 ### Must
 * Cloth as intractable material

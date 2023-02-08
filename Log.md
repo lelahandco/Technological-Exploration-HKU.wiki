@@ -5,15 +5,23 @@ After going through the assignment and assessing what we wanted to learn in this
 
 ## MoSCoW
 ### Must
-Hello
+* Cloth as intractable material
+* Using a microcontroller to make a standalone system
+
 ### Should
-Hi
+
+
 ### Could
-Ha
+
+
 ### Would
-Ho
+
 
 ## Links
 * https://plugdata.org/ (To use as part of Pure Data)
 * https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up
 * https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4 (Raspberry Pi audio)
+
+### daisy seed
+* https://midiamsterdam.nl/electrosmith-daisy-seed.html
+* https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/

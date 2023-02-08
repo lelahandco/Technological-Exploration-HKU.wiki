@@ -2,10 +2,10 @@ This is the log page. Here we will keep track of our weekly progress and log any
 
 # Planning
 
-# March 22
+### March 22
 Presentation of artefact(s) + feedback and pointers for improvement
 
-# March 29th
+### March 29th
 Delivery of artifact(s)
 
 # Week one

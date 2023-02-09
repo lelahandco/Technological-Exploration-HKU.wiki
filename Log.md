@@ -32,10 +32,10 @@ We sat together and previewed the already existing work (that Hwanhee made). The
 * Make a garden of intractable cloth flowers
 
 ## Links
-* https://plugdata.org/ (To use as part of Pure Data)
-* https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up
-* https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4 (Raspberry Pi audio)
+* [Plug Data](https://plugdata.org/)
+* [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
+* [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
 
 ### daisy seed
-* https://midiamsterdam.nl/electrosmith-daisy-seed.html
-* https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/
+* [Buy Daisy Seed](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
+* [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)

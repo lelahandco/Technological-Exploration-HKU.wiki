@@ -1,1 +1,1 @@
-A student project by Hwanhee Kim & Lelah van Eijnsbergen
+A student project by Hwanhee Kim & Lelah van Eijnsbergen 🧑‍🏫

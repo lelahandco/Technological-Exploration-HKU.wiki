@@ -20,16 +20,20 @@ We sat together and previewed the already existing work (that Hwanhee made). The
 * System makes sound with incoming data from Cloth 
 
 ### Should
-* Make use of Pure data - Plugdata
 * Make new cloth object(s)
+* Do research on the interactive aspect
 
 ### Could
 * Make algorithmic composition (in musical coding language)
-* Do research on the interactive aspect
+* Make is usable for performance
 
 ### Would
 * Fashion runway show
 * Make a garden of intractable cloth flowers
+
+# Week one Feb 13 -> 19
+FEB 15
+We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a specific musical coding language, and be more specific with what microcontroller/computer to use.
 
 ## Links
 * [Plug Data](https://plugdata.org/)

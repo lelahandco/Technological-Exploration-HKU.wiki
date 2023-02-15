@@ -40,9 +40,11 @@ We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a 
 * [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
 * [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
 
-## Thread/Material
+### Thread/Material
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
 
 ### daisy seed
-* [Buy Daisy Seed](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
+* [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
+* [Buy Daisy Seed 2](https://www.electro-smith.com/daisy/daisy)
+* [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
 * [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)

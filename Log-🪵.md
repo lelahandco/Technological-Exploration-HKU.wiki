@@ -41,10 +41,18 @@ We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a 
 * [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
 
 ### Thread/Material
+* [E-Textile Bart-francis] (https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
+
+### E-Textile Reference
+* [Textile-academy] (https://class.textile-academy.org/classes/2022-23/week05/)
+* [Kobakant] (https://www.kobakant.at/DIY/?p=7639)
 
 ### daisy seed
 * [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
 * [Buy Daisy Seed 2](https://www.electro-smith.com/daisy/daisy)
 * [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
 * [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
+
+### Arduino
+* [Arduino Resistance Measurement] (https://circuits4you.com/2016/05/13/arduino-resistance-measurement/)

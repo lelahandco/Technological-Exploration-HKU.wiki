@@ -15,12 +15,12 @@ FEB 10 We sat together and previewed the already existing work (that Hwanhee mad
 
 ## MoSCoW
 ### Must
-* Cloth as intractable material
+* Textile as intractable material
 * Using a microcontroller to make a standalone system
-* System makes sound with incoming data from Cloth 
+* System makes sound with incoming data from textile 
 
 ### Should
-* Make new cloth object(s)
+* Make new textile object(s)
 * Do research on the interactive aspect
 
 ### Could

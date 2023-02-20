@@ -35,18 +35,21 @@ FEB 10 We sat together and previewed the already existing work (that Hwanhee mad
 FEB 15
 We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a specific musical coding language, and be more specific with what microcontroller/computer to use.
 
+FEB 20
+We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use.
+
 ## Links
 * [Plug Data](https://plugdata.org/)
 * [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
 * [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
 
 ### Thread/Material
-* [E-Textile Bart-francis] (https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
+* [E-Textile Bart-francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
 
 ### E-Textile Reference
-* [Textile-academy] (https://class.textile-academy.org/classes/2022-23/week05/)
-* [Kobakant] (https://www.kobakant.at/DIY/?p=7639)
+* [Textile-academy](https://class.textile-academy.org/classes/2022-23/week05/)
+* [Kobakant](https://www.kobakant.at/DIY/?p=7639)
 
 ### daisy seed
 * [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)

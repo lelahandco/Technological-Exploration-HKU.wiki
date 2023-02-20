@@ -38,6 +38,8 @@ We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a 
 FEB 20
 We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use.
 
+We decided we will make an e-textile sweater with multiple analogue resistors (conductive thread) that encourage the connecting of bodies. The different parts would make their own sound and together make a concert of sounds. 
+
 ## Links
 * [Plug Data](https://plugdata.org/)
 * [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)

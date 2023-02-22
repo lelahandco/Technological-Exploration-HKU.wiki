@@ -59,7 +59,7 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 * [Textile-academy](https://class.textile-academy.org/classes/2022-23/week05/)
 * [Kobakant](https://www.kobakant.at/DIY/?p=7639)
 
-### daisy seed
+### Daisy Seed
 * [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
 * [Buy Daisy Seed 2](https://www.electro-smith.com/daisy/daisy)
 * [Daisy Seed GitHub Documentation](https://github.com/electro-smith)

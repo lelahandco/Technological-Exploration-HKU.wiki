@@ -66,4 +66,4 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 * [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
 
 ### Arduino
-* [Arduino Resistance Measurement] (https://circuits4you.com/2016/05/13/arduino-resistance-measurement/)
+* [Arduino Resistance Measurement](https://circuits4you.com/2016/05/13/arduino-resistance-measurement/)

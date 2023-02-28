@@ -42,14 +42,14 @@ We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a 
 FEB 20
 We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use. We decided we will make an e-textile sweater with multiple analogue resistors (conductive thread) that encourage the connecting of bodies. The different parts would make their own sound and together make a concert of sounds. 
 
-# Week three Feb 27 -> May 4
-FEB 28
-A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design.
-
 ### Prototype deliverables
 * Sweater approximately the size of a hand
 * 2 different resistive patches connected via alligator clips to the Arduino
 * Arduino code to test how strong the resistance is (and make funky noises).
+
+# Week three Feb 27 -> May 4
+FEB 28
+A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design.
 
 ## Links
 * [Plug Data](https://plugdata.org/)

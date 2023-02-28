@@ -43,13 +43,13 @@ FEB 20
 We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use. We decided we will make an e-textile sweater with multiple analogue resistors (conductive thread) that encourage the connecting of bodies. The different parts would make their own sound and together make a concert of sounds. 
 
 ### Prototype deliverables
-* Sweater approximately the size of a hand
+* Sweater approximately the size of a handhttps://github.com/lelahandco/Technological-Exploration-HKU/wiki/_new
 * 2 different resistive patches connected via alligator clips to the Arduino
 * Arduino code to test how strong the resistance is (and make funky noises).
 
 # Week three Feb 27 -> May 4
 FEB 28
-A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design.
+A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design. We purchased conductive fabric to experiment with on our own. Getting the right Microcontroller and planning what code to use is a big obstacle at this point in time.
 
 [CONDUCTIVE POMPOM](https://www.kobakant.at/DIY/?p=2028)
 ![IMG_8942](https://user-images.githubusercontent.com/87419398/221888678-5e3fe239-d13c-4bc2-a8fe-5ef5c8a9683b.jpg)

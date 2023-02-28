@@ -51,7 +51,7 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 FEB 28
 A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design.
 
-
+[CONDUCTIVE POMPOM](https://www.kobakant.at/DIY/?p=2028)
 ![IMG_8942](https://user-images.githubusercontent.com/87419398/221888678-5e3fe239-d13c-4bc2-a8fe-5ef5c8a9683b.jpg)
 
 

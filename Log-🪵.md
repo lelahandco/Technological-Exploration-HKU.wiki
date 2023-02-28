@@ -51,6 +51,9 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 FEB 28
 A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design.
 
+[Uploading IMG_8942.heic…]()
+
+
 ## Links
 * [Plug Data](https://plugdata.org/)
 * [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)

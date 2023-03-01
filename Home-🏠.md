@@ -1,7 +1,7 @@
 Welcome to the **Technological-Exploration-HKU** wiki! This is the **home-page** where we will link to the various other pages.
 * [Code 🧑‍💻](https://github.com/lelahandco/Technological-Exploration-HKU)
-* [Log 🪵](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/log)
-* [Research 🧑‍🎓](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/research)
+* [Log 🪵](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/log-🪵)
+* [Research 🧑‍🎓](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/research-🧑‍🎓)
 
 If you have any questions about or comments on this project, please don't hesitate to email LvanEijnsbergen@outlook.com
 

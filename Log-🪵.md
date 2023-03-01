@@ -56,18 +56,15 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 
 
 ## Links
-* [Sound Lab Amsterdam](https://www.muziekgebouw.nl/pQoxDSw/wat-is-soundlab)
-* [Plug Data](https://plugdata.org/)
-* [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
-* [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
 
 ### Thread/Material
 * [E-Textile Bart-francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
 
-### E-Textile Reference
+### Reference
 * [Textile-academy](https://class.textile-academy.org/classes/2022-23/week05/)
 * [Kobakant](https://www.kobakant.at/DIY/?p=7639)
+* [Sound Lab Amsterdam](https://www.muziekgebouw.nl/pQoxDSw/wat-is-soundlab)
 
 ### Daisy Seed
 * [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
@@ -75,5 +72,8 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 * [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
 * [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
 
-### Arduino
+### ETC
 * [Arduino Resistance Measurement](https://circuits4you.com/2016/05/13/arduino-resistance-measurement/)
+* [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
+* [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)
+* [Plug Data](https://plugdata.org/)

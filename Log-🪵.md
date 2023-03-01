@@ -54,6 +54,8 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 [CONDUCTIVE POMPOM](https://www.kobakant.at/DIY/?p=2028)
 ![IMG_8942](https://user-images.githubusercontent.com/87419398/221888678-5e3fe239-d13c-4bc2-a8fe-5ef5c8a9683b.jpg)
 
+MAR 1
+We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
 ## Links
 

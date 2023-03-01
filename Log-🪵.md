@@ -56,7 +56,7 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 
 
 ## Links
-* [Sound Lab Amsterdam] (https://www.muziekgebouw.nl/pQoxDSw/wat-is-soundlab)
+* [Sound Lab Amsterdam](https://www.muziekgebouw.nl/pQoxDSw/wat-is-soundlab)
 * [Plug Data](https://plugdata.org/)
 * [Raspberry Pi setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
 * [Raspberry Pi audio setup](https://projects.raspberrypi.org/en/projects/raspberry-pi-using/4)

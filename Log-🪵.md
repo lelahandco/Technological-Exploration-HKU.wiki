@@ -57,7 +57,7 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 
 ## Links
 
-###Lelah Interaction Design Research
+### Lelah Interaction Design Research
 * [Dutch Notion](https://lelahhku.notion.site/Sid-2c-De-Gebruiker-142ac928320d421fa4853505bbb37b1b)
 
 ### Thread/Material

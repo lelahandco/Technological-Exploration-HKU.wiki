@@ -59,9 +59,6 @@ We presented our progress on class. The teachers are helping us get the material
 
 ## Links
 
-### Lelah Interaction Design Research
-* [Dutch Notion](https://lelahhku.notion.site/Sid-2c-De-Gebruiker-142ac928320d421fa4853505bbb37b1b)
-
 ### Thread/Material
 * [E-Textile Bart-francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
@@ -76,6 +73,9 @@ We presented our progress on class. The teachers are helping us get the material
 * [Buy Daisy Seed 2](https://www.electro-smith.com/daisy/daisy)
 * [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
 * [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
+
+### Lelah Interaction Design Research
+* [Dutch Notion](https://lelahhku.notion.site/Sid-2c-De-Gebruiker-142ac928320d421fa4853505bbb37b1b)
 
 ### ETC
 * [Arduino Resistance Measurement](https://circuits4you.com/2016/05/13/arduino-resistance-measurement/)

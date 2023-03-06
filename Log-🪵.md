@@ -72,10 +72,11 @@ Working in the texspace. Testing different e-textiles (with Arduino UNO) and set
 * [Sound Lab Amsterdam](https://www.muziekgebouw.nl/pQoxDSw/wat-is-soundlab)
 
 ### Daisy Seed
+* [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
+* [Daisy Seed Forum](https://forum.electro-smith.com)
+* [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
 * [Buy Daisy Seed 1](https://midiamsterdam.nl/electrosmith-daisy-seed.html)
 * [Buy Daisy Seed 2](https://www.electro-smith.com/daisy/daisy)
-* [Daisy Seed GitHub Documentation](https://github.com/electro-smith)
-* [Daisy Seed Pure Data](https://www.reddit.com/r/puredata/comments/vdomfc/turn_your_pure_data_patcher_into_a_hardware_synth/)
 
 ### Lelah Interaction Design Research
 * [Dutch Notion](https://lelahhku.notion.site/Sid-2c-De-Gebruiker-142ac928320d421fa4853505bbb37b1b)

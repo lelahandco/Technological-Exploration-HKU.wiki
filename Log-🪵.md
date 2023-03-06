@@ -57,6 +57,9 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 MAR 1
 We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
+MAR 6
+Working in the texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata.
+
 ## Links
 
 ### Thread/Material

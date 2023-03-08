@@ -12,7 +12,8 @@ Presentation of artifact(s) + feedback and pointers for improvement
 Delivery of artifact(s)
 
 # Week 0️⃣
-Feb 6 -> 12
+_Feb 6 -> 12_
+
 FEB 8 After going through the assignment and assessing what we wanted to learn in this class, we found that we share an interest in interactive works that rely on touch. We both wanted to learn how to use the Raspberry Pi to link hardware and (musical) coding languages together.
 
 FEB 10 We sat together and previewed the already existing work (that Hwanhee made). Then we made a MoSCoW and discussed our options for different microcontrollers. Lastly, we configured the GitHub, so we can both use it.
@@ -35,11 +36,15 @@ FEB 10 We sat together and previewed the already existing work (that Hwanhee mad
 * Fashion runway show
 * Make a garden of intractable cloth flowers
 
-# Week 1️⃣ Feb 13 -> 19
+# Week 1️⃣
+_Feb 13 -> 19_
+
 FEB 15
 We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a specific musical coding language, and be more specific with what microcontroller/computer to use.
 
-# Week 2️⃣ Feb 20 -> 26
+# Week 2️⃣
+_Feb 20 -> 26_
+
 FEB 20
 We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use. We decided we will make an e-textile sweater with multiple analogue resistors (conductive thread) that encourage the connecting of bodies. The different parts would make their own sound and together make a concert of sounds. 
 
@@ -48,7 +53,9 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 * 2 different resistive patches connected via alligator clips to the Arduino
 * Arduino code to test how strong the resistance is (and make funky noises).
 
-# Week 3️⃣ Feb 27 -> Mar 4
+# Week 3️⃣
+_Feb 27 -> Mar 4_
+
 FEB 28
 A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design. We purchased conductive fabric to experiment with on our own. Getting the right Microcontroller and planning what code to use is a big obstacle at this point in time.
 
@@ -58,7 +65,9 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 MAR 1
 We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
-# Week 4️⃣ Mar 6 -> Mar 11
+# Week 4️⃣
+_Mar 6 -> Mar 11_
+
 MAR 6
 Working in the HKU Texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata. Looking through the available documentation for the Daisy Seed exploring the possibilities (and seeing up an account on the Daisy Seed Forum).
 

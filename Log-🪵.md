@@ -59,6 +59,8 @@ We presented our progress on class. The teachers are helping us get the material
 
 MAR 6
 Working in the texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata.
+![IMG_20230306_153907](https://user-images.githubusercontent.com/102801343/223677502-812bc831-9fce-442f-8178-1140839e17d6.jpg)
+
 
 ## Links
 

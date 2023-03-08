@@ -47,7 +47,7 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 * 2 different resistive patches connected via alligator clips to the Arduino
 * Arduino code to test how strong the resistance is (and make funky noises).
 
-# Week three Feb 27 -> May 4
+# Week three Feb 27 -> Mar 4
 FEB 28
 A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design. We purchased conductive fabric to experiment with on our own. Getting the right Microcontroller and planning what code to use is a big obstacle at this point in time.
 
@@ -57,6 +57,7 @@ A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted 
 MAR 1
 We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
+# Week four Mar 6 -> Mar 11
 MAR 6
 Working in the HKU Texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata. Looking through the available documentation for the Daisy Seed exploring the possibilities (and seeing up an account on the Daisy Seed Forum)
 ![IMG_20230306_153907](https://user-images.githubusercontent.com/102801343/223677502-812bc831-9fce-442f-8178-1140839e17d6.jpg)

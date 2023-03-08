@@ -58,9 +58,11 @@ MAR 1
 We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
 MAR 6
-Working in the texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata. Looking through the available documentation for the Daisy Seed exploring the possibilities (and seeing up an account on the Daisy Seed Forum)
+Working in the HKU Texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata. Looking through the available documentation for the Daisy Seed exploring the possibilities (and seeing up an account on the Daisy Seed Forum)
 ![IMG_20230306_153907](https://user-images.githubusercontent.com/102801343/223677502-812bc831-9fce-442f-8178-1140839e17d6.jpg)
 
+MAR 8
+After having problems with the example blink code (Arduino IDE 1.8) [I got help](https://forum.electro-smith.com/t/arduino-ide-setup-not-going-well/2683/11) on the Daisy Seed Forum, and it turned out that I needed to use Arduino IDE 2.0. It works! 
 
 ## Links
 

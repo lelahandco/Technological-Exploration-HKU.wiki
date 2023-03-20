@@ -78,6 +78,7 @@ After having problems with the example blink code (Arduino IDE 1.8) [I got help]
 
 # Week 6️⃣
 _Mar 20 -> Mar 24_
+
 MAR 20
 Lelah did research on [DaisyDuino🌼](https://github.com/electro-smith/DaisyDuino) and put first version of code together for more experimentation with the actual e-textiles the following day 
 

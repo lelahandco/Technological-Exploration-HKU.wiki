@@ -76,6 +76,11 @@ Working in the HKU Texspace. Testing different e-textiles (with Arduino UNO) and
 MAR 8
 After having problems with the example blink code (Arduino IDE 1.8) [I got help](https://forum.electro-smith.com/t/arduino-ide-setup-not-going-well/2683/11) on the Daisy Seed Forum, and it turned out that I needed to use Arduino IDE 2.0. It works!🎆
 
+# Week 6️⃣
+_Mar 20 -> Mar 24_
+MAR 20
+Lelah did research on [DaisyDuino🌼](https://github.com/electro-smith/DaisyDuino) and put first version of code together for more experimentation with the actual e-textiles the following day 
+
 ## Links
 
 ### Thread/Material

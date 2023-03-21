@@ -87,6 +87,7 @@ Lelah did research on [DaisyDuino🌼](https://github.com/electro-smith/DaisyDui
 ### Thread/Material
 * [E-Textile Bart-francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
+* [How to make a pompom](https://youtu.be/zok9hqyhTQ4)
 
 ### Reference
 * [Textile-academy](https://class.textile-academy.org/classes/2022-23/week05/)

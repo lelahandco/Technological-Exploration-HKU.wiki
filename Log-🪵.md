@@ -104,6 +104,14 @@ There are now 5 types of Pom Poms.
 The red thread wasn't thick, but I was able to make pompoms with it.
 The Naivy yarn was too hard and the gray yarn too fine to make pompoms. So we will have to make red pompoms mixed with naivy&grey.
 
+MAR 21
+![circuit tryout](https://user-images.githubusercontent.com/87419398/226665094-7468c2c1-a2b4-4103-9cfe-187b1d0951ce.jpg)
+
+https://user-images.githubusercontent.com/87419398/226665127-5d1570cb-f16c-408c-ab81-18f5ebd7143d.mp4
+
+
+
+
 ## Links
 
 ### Thread/Material

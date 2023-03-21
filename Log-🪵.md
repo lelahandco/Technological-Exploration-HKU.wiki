@@ -106,8 +106,8 @@ The Naivy yarn was too hard and the gray yarn too fine to make pompoms. So we wi
 
 MAR 21
 ![circuit tryout](https://user-images.githubusercontent.com/87419398/226665094-7468c2c1-a2b4-4103-9cfe-187b1d0951ce.jpg)
-https://user-images.githubusercontent.com/87419398/226665127-5d1570cb-f16c-408c-ab81-18f5ebd7143d.mp4
 
+https://user-images.githubusercontent.com/87419398/226666443-5336e7aa-de05-4412-9838-b5a5a7e3787d.mp4
 
 We combined the hardware and the Daisyduino code. I seems to work some of the time but the hardware connection was irregular, resulting in a constant value most of the time. We'll have to bring this problem to class tomorrow.
 

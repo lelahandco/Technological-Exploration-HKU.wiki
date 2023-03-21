@@ -91,7 +91,7 @@ We have 3 types of e-textiles with different conductivity.
 3)
 
 ![01 measureresist](https://user-images.githubusercontent.com/87419398/226587586-119256e4-1944-45ac-856d-fc3f70258850.jpg)
-1m200cm(=15cm*80) : 85 ~ 100 Ohms
+12m(=15cm*80) : 85 ~ 100 Ohms
 
 ![03 pompomdonut](https://user-images.githubusercontent.com/87419398/226587589-a1d183a5-3d6c-49c1-b419-e04afca04d57.jpg)
 ![04 pompomthread](https://user-images.githubusercontent.com/87419398/226587592-e71ca0cd-a9ed-440f-be76-99a4852804e6.jpg)

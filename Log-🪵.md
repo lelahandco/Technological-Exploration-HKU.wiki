@@ -82,12 +82,33 @@ _Mar 20 -> Mar 24_
 MAR 20
 Lelah did research on [DaisyDuino🌼](https://github.com/electro-smith/DaisyDuino) and put first version of code together for more experimentation with the actual e-textiles the following day 
 
+Hwanhee made 5 kinds of pompom with 3 different e-textiles.
+
+![00 3kinds](https://user-images.githubusercontent.com/87419398/226587581-60c90ce0-a581-4732-a7e3-d7dffda6ecce.jpg)
+We have 3 types of e-textiles with different conductivity.
+1)
+2)
+3)
+
+![01 measureresist](https://user-images.githubusercontent.com/87419398/226587586-119256e4-1944-45ac-856d-fc3f70258850.jpg)
+1m200cm(=15cm*80) : 85 ~ 100 Ohms
+
+![03 pompomdonut](https://user-images.githubusercontent.com/87419398/226587589-a1d183a5-3d6c-49c1-b419-e04afca04d57.jpg)
+![04 pompomthread](https://user-images.githubusercontent.com/87419398/226587592-e71ca0cd-a9ed-440f-be76-99a4852804e6.jpg)
+![05 pompom process](https://user-images.githubusercontent.com/87419398/226587595-cbdafe7d-ce60-4da0-9176-0ec2dcf4e343.jpg)
+![06 pompom1](https://user-images.githubusercontent.com/87419398/226587596-45a1f84c-0cb3-42bd-addc-a1c20f81b35b.jpg)
+I made pompoms using this method: [How to make a pompom](https://youtu.be/zok9hqyhTQ4)
+
+![07 pompoms](https://user-images.githubusercontent.com/87419398/226587597-579fe5f2-b7a8-4846-bd26-a5aff12cc913.jpg)
+There are now 5 types of Pom Poms.
+The red thread wasn't thick, but I was able to make pompoms with it.
+The Naivy yarn was too hard and the gray yarn too fine to make pompoms. So we will have to make red pompoms mixed with naivy&grey.
+
 ## Links
 
 ### Thread/Material
 * [E-Textile Bart-francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 * [Resistive thread India Mart](https://www.indiamart.com/proddetail/resistive-thread-8573341612.html)
-* [How to make a pompom](https://youtu.be/zok9hqyhTQ4)
 
 ### Reference
 * [Textile-academy](https://class.textile-academy.org/classes/2022-23/week05/)

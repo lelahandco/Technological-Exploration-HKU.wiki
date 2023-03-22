@@ -114,7 +114,7 @@ We combined the hardware and the Daisyduino code. I seems to work some of the ti
 MAR 22
 Testing the faulty setup, the problem is found in how the daisy interprets the message or the software. The sensor seems to work as intended.
 
-Completely disconnecting the daisy seed from the circuit, it still doesn't read any meaningful data
+Completely disconnecting the daisy seed from the circuit and linking the 3.3v to the A0 (or A1) directly, it still doesn't read any meaningful data.
 
 even with the simplest code (in Arduino / Daisy):
 ```

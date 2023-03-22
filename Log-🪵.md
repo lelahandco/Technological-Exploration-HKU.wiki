@@ -111,6 +111,9 @@ https://user-images.githubusercontent.com/87419398/226666443-5336e7aa-de05-4412-
 
 We combined the hardware and the Daisyduino code. I seems to work some of the time but the hardware connection was irregular, resulting in a constant value most of the time. We'll have to bring this problem to class tomorrow.
 
+MAR 22
+Testing the faulty setup, the problem is found in how the daisy interprets the message or the software. The sensor seems to work as intended.
+
 ## Links
 
 ### Thread/Material

@@ -117,7 +117,8 @@ Testing the faulty setup, the problem is found in how the daisy interprets the m
 Completely disconnecting the daisy seed from the circuit, it still doesn't read any meaningful data
 
 even with the simplest code (in Arduino / Daisy):
-```void setup() {
+```
+void setup() {
   // put your setup code here, to run once:
   pinMode(A1,INPUT);
   Serial.begin(9600);
@@ -128,7 +129,8 @@ void loop() {
   int in = analogRead(A1);
   Serial.println(in);
   delay(10);
-}```
+}
+```
 
 ## Links
 

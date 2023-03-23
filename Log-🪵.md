@@ -116,6 +116,9 @@ Testing the faulty setup, the problem is found in how the daisy interprets the m
 
 Completely disconnecting the daisy seed from the circuit and linking the 3.3v to the A0 (or A1) directly, it still doesn't read any meaningful data.
 
+MAR 23
+Lelah made a prototype with a teensy 3.2, arduino IDE & Max msp. It can be found in the code under "teensyTest"
+
 even with the simplest code (in Arduino / Daisy):
 ```
 void setup() {

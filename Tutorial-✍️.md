@@ -59,7 +59,7 @@ Cut a length of yarn about 10cm, slip the strand of yarn in-between, and tie off
 
 With some leftover cloth a cardboard box, and make a fluffy surface for kids to play with it !
 
-On left and right side of a pompom, attach&sew conductive thread(non-resistive) and make two holes so the circuit goes inside of the box.
+To the left and right side of a pompom, attach & sew conductive thread(non-resistive) and make two tiny holes(with a needle) so the circuit goes inside of the box.
 
 ![13](https://user-images.githubusercontent.com/87419398/228300448-4b1a2893-b1a3-4374-975d-b8f6719fbdc5.jpg)
 ![14](https://user-images.githubusercontent.com/87419398/228300486-ef6ceba4-0025-4871-b385-b9a0ef3a492a.jpg)

@@ -152,9 +152,14 @@ In [thingivers](https://www.thingiverse.com/), people share files for 3D printer
 ![14](https://user-images.githubusercontent.com/87419398/228202590-511adf2d-a3c8-43a2-b628-e8259ee40340.jpg)
 ![15](https://user-images.githubusercontent.com/87419398/228202593-5ee4c1df-0731-460e-843f-b05b71ade72d.jpg)
 
+
 <b>MAR 28</b>
 Lelah worked on the arduino IDE/Teensy & Max msp code. The files can be found at "PompomTeensy"🌸.
 
+
+
+<img width="272" alt="Max_mutpwqZYo7" src="https://user-images.githubusercontent.com/102801343/228217242-7b89de4f-49d4-4a16-895f-f92061752da6.png">
+_A screenshot of the max msp code_
 
 ## Links
 

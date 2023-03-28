@@ -26,7 +26,7 @@ To make a pompom, we need E-Textile(s)
 and a pompom maker.
 ![10](https://user-images.githubusercontent.com/87419398/228292394-708012fd-163e-4300-9f79-73fc1eb41ce0.jpg)
 
-* Tips
+❗Tips
 - Download the 3d model code from here: [Parametric Pompom Maker](https://www.thingiverse.com/thing:2749511).
 Import it with [Cura](https://www.createeducation.com/software/cura/) to 3d print it.
 - To customize the size and shape, use [OpenSCAD](https://openscad.org/).

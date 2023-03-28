@@ -66,3 +66,9 @@ To the left and right side of a pompom, attach & sew conductive thread(non-resis
 ![14](https://user-images.githubusercontent.com/87419398/228300486-ef6ceba4-0025-4871-b385-b9a0ef3a492a.jpg)
 
 
+## Circuit
+
+![Teensy circuit](https://user-images.githubusercontent.com/87419398/228326723-727b4669-7519-4bd9-965e-bfd06880e177.png)
+
+Connect the two lines from a pompom to the circuit.
+

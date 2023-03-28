@@ -134,7 +134,7 @@ void loop() {
 
 
 <b>MAR 23</b>
-Lelah made a prototype with a teensy 3.2, arduino IDE & Max msp. It can be found in the code under "teensyTest" 🧪.
+Lelah made a prototype with a teensy 3.2, arduino IDE & Max msp. It can be found in the code under "teensyTest" 🧪 (updated code under "PompomTeensy")
 
 <b>MAR 27</b>
 Hwanhee made a sustainable cloth toy box that can hold teensy and a breadboard. At Texspace, Michelle gave some useful tips and lent a 3D printed pompom maker so we could make even more fluffy pompoms! She shared the 3D model code for Pompom Maker: [Parametric Pompom Maker](https://www.thingiverse.com/thing:2749511)
@@ -152,6 +152,8 @@ In [thingivers](https://www.thingiverse.com/), people share files for 3D printer
 ![14](https://user-images.githubusercontent.com/87419398/228202590-511adf2d-a3c8-43a2-b628-e8259ee40340.jpg)
 ![15](https://user-images.githubusercontent.com/87419398/228202593-5ee4c1df-0731-460e-843f-b05b71ade72d.jpg)
 
+<b>MAR 28</b>
+Lelah worked on the arduino IDE/Teensy & Max msp code. The files can be found at "PompomTeensy"🌸.
 
 
 ## Links

@@ -39,13 +39,13 @@ FEB 10 We sat together and previewed the already existing work (that Hwanhee mad
 # Week 1️⃣
 _Feb 13 -> 19_
 
-FEB 15
+<b>FEB 15</b>
 We presented our concept and MoSCoW. We asked to change our MoSCoW to exclude a specific musical coding language, and be more specific with what microcontroller/computer to use.
 
 # Week 2️⃣
 _Feb 20 -> 26_
 
-FEB 20
+<b>FEB 20</b>
 We went to visit Michelle Vossen in their workshop. They showed us a lot of different things like: Different types of conductive threads, techniques for using these threads, concepts on fabrics and analoge & digital sensors and code we can use. We decided we will make an e-textile sweater with multiple analogue resistors (conductive thread) that encourage the connecting of bodies. The different parts would make their own sound and together make a concert of sounds. 
 
 ### Prototype deliverables
@@ -56,30 +56,30 @@ We went to visit Michelle Vossen in their workshop. They showed us a lot of diff
 # Week 3️⃣
 _Feb 27 -> Mar 4_
 
-FEB 28
+<b>FEB 28</b>
 A small hiccup in our plans: Michelle Vossen was sick on monday, which resulted in us not being able to ask her questions and experiment with her fabrics for our first prototype. We changed our vision for the project from a wearable piece to something with more play potential. This could be balls that can be touched (together) or something else with an open/toy like design. We purchased conductive fabric to experiment with on our own. Getting the right Microcontroller and planning what code to use is a big obstacle at this point in time.
 
 [CONDUCTIVE POMPOM](https://www.kobakant.at/DIY/?p=2028)
 ![IMG_8942](https://user-images.githubusercontent.com/87419398/221888678-5e3fe239-d13c-4bc2-a8fe-5ef5c8a9683b.jpg)
 
-MAR 1
+<b>MAR 1</b>
 We presented our progress on class. The teachers are helping us get the materials we need and were positive about our progress.
 
 # Week 4️⃣
 _Mar 6 -> Mar 11_
 
-MAR 6
+<b>MAR 6</b>
 Working in the HKU Texspace. Testing different e-textiles (with Arduino UNO) and setting up Daisy Seed with Arduino IDE, MAX gen~ and Plugdata. Looking through the available documentation for the Daisy Seed exploring the possibilities (and seeing up an account on the Daisy Seed Forum).
 
 ![IMG_20230306_153907](https://user-images.githubusercontent.com/102801343/223677502-812bc831-9fce-442f-8178-1140839e17d6.jpg)
 
-MAR 8
+<b>MAR 8</b>
 After having problems with the example blink code (Arduino IDE 1.8) [I got help](https://forum.electro-smith.com/t/arduino-ide-setup-not-going-well/2683/11) on the Daisy Seed Forum, and it turned out that I needed to use Arduino IDE 2.0. It works!🎆
 
 # Week 6️⃣
 _Mar 20 -> Mar 24_
 
-MAR 20
+<B>MAR 20</b>
 Lelah did research on [DaisyDuino🌼](https://github.com/electro-smith/DaisyDuino) and put first version of code together for more experimentation with the actual e-textiles the following day 
 
 Hwanhee made 5 kinds of pompom with 3 different e-textiles.
@@ -104,14 +104,14 @@ There are now 5 types of Pom Poms.
 The red thread wasn't thick, but I was able to make pompoms with it.
 The Naivy yarn was too hard and the gray yarn too fine to make pompoms. So we will have to make red pompoms mixed with naivy&grey.
 
-MAR 21
+<b>MAR 21</b>
 ![circuit tryout](https://user-images.githubusercontent.com/87419398/226665094-7468c2c1-a2b4-4103-9cfe-187b1d0951ce.jpg)
 
 https://user-images.githubusercontent.com/87419398/226666443-5336e7aa-de05-4412-9838-b5a5a7e3787d.mp4
 
 We combined the hardware and the Daisyduino code. I seems to work some of the time but the hardware connection was irregular, resulting in a constant value most of the time. We'll have to bring this problem to class tomorrow.
 
-MAR 22
+<b>MAR 22</b>
 Testing the faulty setup, the problem is found in how the daisy interprets the message or the software. The sensor seems to work as intended.
 
 Completely disconnecting the daisy seed from the circuit and linking the 3.3v to the A0 (or A1) directly, it still doesn't read any meaningful data.
@@ -133,7 +133,7 @@ void loop() {
 ```
 
 
-MAR 23
+<b>MAR 23</b>
 Lelah made a prototype with a teensy 3.2, arduino IDE & Max msp. It can be found in the code under "teensyTest" 🧪.
 
 <b>MAR 27</b>

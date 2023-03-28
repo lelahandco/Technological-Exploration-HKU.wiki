@@ -50,6 +50,17 @@ Repeat it with the rest two pieces.
 <b>03</b>
 
 Put two ring pieces on and below to hold the yarns and keep the shape. Cut the donut all the way around. 
-Cut a length of yarn about 10cm, slip the strand of yarn in-between. Tie pompoms tight.
+Cut a length of yarn about 10cm, slip the strand of yarn in-between, and tie off a pompom to be secure.
 
 ![12](https://user-images.githubusercontent.com/87419398/228295660-d2bd7cc0-a30a-4efc-8500-62816ce06877.jpg)
+
+
+<b>04</b>
+
+With some leftover cloth a cardboard box, and make a fluffy surface for kids to play with it !
+
+On left and right side of a pompom, attach&sew conductive thread(non-resistive) and make two holes so the circuit goes inside of the box.
+
+![13](https://user-images.githubusercontent.com/87419398/228300448-4b1a2893-b1a3-4374-975d-b8f6719fbdc5.jpg)
+![14](https://user-images.githubusercontent.com/87419398/228300486-ef6ceba4-0025-4871-b385-b9a0ef3a492a.jpg)
+

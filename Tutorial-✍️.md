@@ -65,3 +65,4 @@ To the left and right side of a pompom, attach & sew conductive thread(non-resis
 ![13](https://user-images.githubusercontent.com/87419398/228300448-4b1a2893-b1a3-4374-975d-b8f6719fbdc5.jpg)
 ![14](https://user-images.githubusercontent.com/87419398/228300486-ef6ceba4-0025-4871-b385-b9a0ef3a492a.jpg)
 
+

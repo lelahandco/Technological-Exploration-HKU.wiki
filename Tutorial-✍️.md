@@ -34,7 +34,7 @@ and a pompom maker.
 > - Download the 3d model code from here: [Parametric Pompom Maker](https://www.thingiverse.com/thing:2749511).
 > Import it with [Cura](https://www.createeducation.com/software/cura/) to 3d print it.
 > - To customize the size and shape, use [OpenSCAD](https://openscad.org/).
-> - If you're not able to 3d print, cut cardboards to donut-shapes with [this method](https://youtu.be/zok9hqyhTQ4).
+> - If you're not able to 3d print, cut cardboards in donut-shapes with [this method](https://youtu.be/zok9hqyhTQ4).
 
 
 

@@ -70,5 +70,5 @@ To the left and right side of a pompom, attach & sew conductive thread(non-resis
 
 ![Teensy circuit](https://user-images.githubusercontent.com/87419398/228326723-727b4669-7519-4bd9-965e-bfd06880e177.png)
 
-Connect the two lines from a pompom to the circuit.
-
+Resistance Measurement.
+Connect the two lines from a pompom to the circuit. 

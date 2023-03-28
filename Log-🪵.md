@@ -159,6 +159,7 @@ Lelah worked on the arduino IDE/Teensy & Max msp code. The files can be found at
 
 
 <img width="272" alt="Max_mutpwqZYo7" src="https://user-images.githubusercontent.com/102801343/228217242-7b89de4f-49d4-4a16-895f-f92061752da6.png">
+
 _A screenshot of the max msp code_
 
 ## Links

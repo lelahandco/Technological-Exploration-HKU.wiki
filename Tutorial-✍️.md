@@ -20,11 +20,15 @@ This page is for a tutorial on how to put together the artifacts we created
 ## Making a Pompom
 
 <b>01</b> 
+
 To make a pompom, we need E-Textile(s)
+
 ![00 2kinds](https://user-images.githubusercontent.com/87419398/228292251-6df7d498-0338-45b5-a341-eeff190aabe6.jpg)
 
 and a pompom maker.
+
 ![10](https://user-images.githubusercontent.com/87419398/228292394-708012fd-163e-4300-9f79-73fc1eb41ce0.jpg)
+
 
 > ❗Tips
 > - Download the 3d model code from here: [Parametric Pompom Maker](https://www.thingiverse.com/thing:2749511).
@@ -32,5 +36,20 @@ and a pompom maker.
 > - To customize the size and shape, use [OpenSCAD](https://openscad.org/).
 > - If you're not able to 3d print, cut cardboards to donut-shapes with [this method](https://youtu.be/zok9hqyhTQ4).
 
+
+
 <b>02</b>
-<b>03</b> Put two half-donut shaped pieces   Wind the thread 
+
+Put two half-donut shaped pieces together and wind the thread tight around them.
+Repeat it with the rest two pieces.
+
+![11](https://user-images.githubusercontent.com/87419398/228295486-d8f1afd2-d51b-42b1-b07f-86f2cc82805f.jpg)
+
+
+
+<b>03</b>
+
+Put two ring pieces on and below to hold the yarns and keep the shape. Cut the donut all the way around. 
+Cut a length of yarn about 10cm, slip the strand of yarn in-between. Tie pompoms tight.
+
+![12](https://user-images.githubusercontent.com/87419398/228295660-d2bd7cc0-a30a-4efc-8500-62816ce06877.jpg)

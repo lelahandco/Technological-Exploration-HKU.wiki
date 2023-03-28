@@ -136,6 +136,14 @@ void loop() {
 MAR 23
 Lelah made a prototype with a teensy 3.2, arduino IDE & Max msp. It can be found in the code under "teensyTest" 🧪.
 
+MAR 27
+Hwanhee has created a sustainable cloth toy box that can hold tinges and breadboards. At Texspace, Michelle gave some useful tips and lent a 3D printed pompom maker so we could make even more fluffy pompoms! She shared the 3D model code for Pom Pom Maker.
+
+In [thingivers](https://www.thingiverse.com/), people share files for 3D printer, laser cutter, or CNC.
+[OpenSCAD](https://openscad.org/) is a software to load and edit 3d models.
+[Cura](https://www.createeducation.com/software/cura/) is a software used for printing 3d model files.
+
+
 ## Links
 
 ### Thread/Material

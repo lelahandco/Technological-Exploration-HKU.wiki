@@ -26,7 +26,7 @@
 - E-Textile (ideally thick ones, You can use more than one kind of E-textile for colours)
 - Stainless Thin Conductive Thread (0 resistive)
 - A small cardboard box
-- Thread and needle (X conductive)
+- Thread and a needle (X conductive)
 - Pieces of Leftover Cloth
 
 **Software** (explanation  how to download in **step 3**) 

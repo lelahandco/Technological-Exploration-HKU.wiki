@@ -5,14 +5,16 @@ This page is for a tutorial on how to put together the artefacts we created
 
 **0️⃣ [What you need to prepare](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#what-you-need-to-prepare) **
 
-**1️⃣ Making a Pompom**
+**1️⃣ [Making a pompom](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#1️⃣-making-a-pompom)**
 
-**2️⃣ Making the Teensy-Circuit**
+**2️⃣ [Making the Teensy-Circuit](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#2️⃣-teensy-circuit)**
 
-**3️⃣ Setting up TeensyDuino**
+**3️⃣ [Setting up TeensyDuino](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#3️⃣-teensyduino)**
 
-**4️⃣ Downloading and running the code**
-
+**4️⃣ [Downloading and running the code](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#4️⃣-downloading-and-running-the-code)**
+- [TeensyDuino Code](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#open-teensyduino-code)
+- [Testing Hardware](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#testing-the-hardware--code)
+- [Running Max 8](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#opening-and-running-max-8)
 
 # What you need to prepare:
 

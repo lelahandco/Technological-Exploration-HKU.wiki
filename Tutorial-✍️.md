@@ -172,7 +172,7 @@ You should see the wonderful colours of the Max patch. But don't be overwelmed, 
 The Max Patch (what you see now) contains lots of comments to show you through the process.
 
 **View reminders before we start**
-> Make sure the teensy is still connected and you've uploaded the code with the _**"VALUE TEST"**_ code commented with "//"
+> Make sure the teensy is still connected and you've uploaded the code with the "VALUE TEST" code commented with "//"
 > Make sure you've closed the Serial monitor in Arduino IDE
 > Go to _**Options > Audio Status...**_ and choose your output (and input device)
 

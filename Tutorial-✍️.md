@@ -72,3 +72,14 @@ Sew and attach conductive thread (non-resistance) to the left and right sides of
 
 Resistance Measurement.
 Connect the two lines from a pompom to the circuit. 
+
+## TeensyDuino
+
+After making your own e-textile pompom & setting up the hardware circuit as shown above, we can start with setting up the software part of this build.
+Let's start with downloading the first coding program we'll need: 
+
+> Download: [Arduino IDE](https://www.arduino.cc/en/software). 
+
+Arduino IDE is a program where we can code for different microcomputers like the Arduino or **Teensy**! After downloading Arduino IDE we can set it up for use with our teensy:
+
+> Follow this short tutorial for the full setup [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html)

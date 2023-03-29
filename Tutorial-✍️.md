@@ -126,12 +126,12 @@ You should now see code, the basis of reality, the fabric of space and time...
 ### Open TeensyDuino Code
 
 Now that you've opened the code and have the hardware ready, we can test the system and see if it's ready for our wonderful sounds.
-Connect the Teensy to your device via USB
+Connect the Teensy to your device via USB.
 
 > In Arduino IDE, make sure that under _**Tools > Board**_ & _**Tools > Port**_ the teensy is connected. 
 If you don't see them as an option, make sure your USB is connected and make sure you've followed [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
 
-> Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code (Select lines 38-41 and press _**Ctrl+/**_
+> Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code or select lines 38-41 and press _**Ctrl+/**_
 > Then Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
 
 > *Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.

@@ -99,7 +99,7 @@ Connect the two lines from a pompom to the circuit.
 After making your own e-textile pompom & setting up the hardware circuit as shown above, we can start with setting up the software part of this build.
 Let's start with downloading the first coding program we'll need: 
 
-> Download: [Arduino IDE](https://www.arduino.cc/en/software). 
+> Download: [Arduino IDE](https://www.arduino.cc/en/software) **Version Legacy IDE (1.8.X)**
 
 Arduino IDE is a program where we can code for different microcomputers like the Arduino or **Teensy**! After downloading Arduino IDE we can set it up for use with our teensy:
 

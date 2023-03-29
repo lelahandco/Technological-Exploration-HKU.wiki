@@ -1,7 +1,7 @@
 This page is for a tutorial on how to put together the artefacts we created
 # E-textile Pompom + TeensyDuino & Max tutorial!
 
-## Steps
+## Steps 🪜
 
 **0️⃣ [What you need to prepare](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#what-you-need-to-prepare)**
 

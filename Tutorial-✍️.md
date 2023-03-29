@@ -181,7 +181,9 @@ The Max Patch (what you see now) contains lots of comments to show you through t
 Time to set up our Max Code, we are almost done!!
 
 > Press "print" in the red box. Check the max console by clicking the hamburger menu/5 stacked lines on the right hand of the screen in Max 8.
-> Now check which port contains a Standard USB Device, change "j" (by "Ctrl+click" an empty space to start editing mode & double clicking the _**"serial j 9600"**_ box) to the letter in the _**"serial j 9600"**_ box so that it corrisponds with that port.
+> Now check which port contains a Standard USB Device, change "j" (by "Ctrl+click" an empty space to start editing/unlocked mode & double clicking the _**"serial j 9600"**_ box) to the letter in the _**"serial j 9600"**_ box so that it corrisponds with that port.
+
+After you've done this exit the editing/unlocked mode by "Ctlr+click" an empty space!
 
 Now press the X/Toggle in the red box... You should see the butting on the bottom of the red box light up every 33 ms.
 **if not?**

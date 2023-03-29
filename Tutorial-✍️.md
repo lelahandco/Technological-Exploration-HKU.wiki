@@ -79,7 +79,7 @@ Cut a length of yarn about 10cm, slip the strand of yarn in-between, and tie off
 
 With some leftover cloth and a cardboard box, make a fluffy surface for kids to play with it !
 
-Sew and attach conductive thread (non-resistance) to the left and right sides of the pom-pom and pierce 2 small holes (with a needle) so that the circuit goes inside the box.
+Sew and attach conductive thread (0 resistive) to the left and right sides of the pom-pom and pierce 2 small holes (with a needle) so that the circuit goes inside the box.
 
 ![15](https://user-images.githubusercontent.com/87419398/228301853-8b7d5eb8-ee2d-4e7f-8df4-e17c6679182e.jpg)
 ![13](https://user-images.githubusercontent.com/87419398/228300448-4b1a2893-b1a3-4374-975d-b8f6719fbdc5.jpg)

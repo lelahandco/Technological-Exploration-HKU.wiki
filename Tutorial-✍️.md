@@ -1,5 +1,7 @@
 This page is for a tutorial on how to put together the artefacts we created
-# How to put this together
+# E-textile Pompom + TeensyDuino & Max tutorial!
+
+## Steps
 
 **0️⃣ What you need to prepare**
 
@@ -112,11 +114,31 @@ Coding can seem daunting, but don't you worry, most of the work is done for you!
 > Open the [Code page of the GitHub](https://github.com/lelahandco/Technological-Exploration-HKU)
 
 Click on the green box that says: _**Code**_, then click on _**download ZIP**_
-
 After the ZIP has downloaded, open the map and UNZIP it in a place on your device (wherever you like!)
 
 > Open **"PompomTeensy.ino"** with the Arduino IDE
 
 You should now see code, the basis of reality, the fabric of space and time...
+
+### Testing hardware & TeensyDuino Code
+
+Now that you've opened the code and have the hardware ready, we can test the system and see if it's ready for our wonderful sounds.
+Connect the Teensy to your device via USB
+
+In Arduino IDE, make sure that under _**Tools > Board**_ & _**Tools > Port**_ the teensy is connected. If you don't see them as an option, make sure your USB is connected and make sure you've followed [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
+
+Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code. Now Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
+
+*Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.
+
+Now that we've uploaded the code, let's see what values we are getting from our pompom!
+
+In Arduino IDE, open _**Tools > Serial Monitor**_ or press _**Ctrl+Shift+M**_
+See the numbers flying through the screen?? that's good!
+
+Now look at how big the numbers are, squeeze the pompom that connected to the Teensy Circut, does the number change? GOOD!
+Does it not? Check if everything is connected (in the right place).
+
+
 
 

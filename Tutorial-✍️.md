@@ -3,7 +3,7 @@ This page is for a tutorial on how to put together the artefacts we created
 
 ## Steps
 
-**0️⃣ [here](# What you need to prepare)
+**0️⃣ [here](# What you need to prepare:)
 
 **1️⃣ Making a Pompom**
 

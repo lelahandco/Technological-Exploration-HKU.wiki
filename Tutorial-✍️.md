@@ -57,7 +57,7 @@ and a pompom maker.
 > - To customize the size and shape, use [OpenSCAD](https://openscad.org/).
 > - If you're not able to 3d print, cut cardboards in donut-shapes with [this method](https://youtu.be/zok9hqyhTQ4).
 
-
+***
 
 <b>02</b>
 
@@ -66,7 +66,7 @@ Repeat it with the rest two pieces.
 
 ![11](https://user-images.githubusercontent.com/87419398/228295486-d8f1afd2-d51b-42b1-b07f-86f2cc82805f.jpg)
 
-
+***
 
 <b>03</b>
 
@@ -75,6 +75,7 @@ Cut a length of yarn about 10cm, slip the strand of yarn in-between, and tie off
 
 ![12](https://user-images.githubusercontent.com/87419398/228295660-d2bd7cc0-a30a-4efc-8500-62816ce06877.jpg)
 
+***
 
 <b>04</b>
 

@@ -189,7 +189,7 @@ Now press the X/Toggle in the red box... You should see the butting on the botto
 
 **If everything is connected correctly, you should be able to see the number in the orange box change when you squeeze the pompom**
 
-Follow the comments on the Max sheet and play around!
+Follow the comments in the Max patch and play around!
 
 # ✅ Questions?
 If you can't figure out a specific part, or you have feedback for us, don't be afraid to contact Lelah at:

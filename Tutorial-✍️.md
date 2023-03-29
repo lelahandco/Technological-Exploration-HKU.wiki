@@ -3,7 +3,7 @@ This page is for a tutorial on how to put together the artefacts we created
 
 ## Steps
 
-**0️⃣  **
+**0️⃣ [What you need to prepare]([https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-✍️#what-you-need-to-prepare](https://github.com/lelahandco/Technological-Exploration-HKU/wiki/Tutorial-%E2%9C%8D%EF%B8%8F#what-you-need-to-prepare)) **
 
 **1️⃣ Making a Pompom**
 

@@ -116,7 +116,7 @@ Coding can seem daunting, but don't you worry, most of the work is done for you!
 Click on the green box that says: _**Code**_, then click on _**download ZIP**_
 After the ZIP has downloaded, open the map and UNZIP it in a place on your device (wherever you like!)
 
-> Open **"PompomTeensy.ino"** with the Arduino IDE
+> Open **"PompomTeensy > PompomTeensy.ino"** with the Arduino IDE
 
 You should now see code, the basis of reality, the fabric of space and time...
 
@@ -141,7 +141,8 @@ Now that we've uploaded the code, let's see what values we are getting from our 
 See the numbers flying through the screen?? That's good!
 
 Now look at how big the numbers are, squeeze the pompom that connected to the Teensy Circuit, does the number change? GOOD!
-*Do the numbers not change when you squeeze the pompom? *
+
+**Do the numbers not change when you squeeze the pompom?**
 - Sometimes e-textiles can be not 100% reliable, if the number seems to hang high, touch the pompom and move it around to bring it back
 - Check if everything is connected (in the right place).* 
 - If that doesn't seem to be the problem, test your pompom, cables and teensy with a multimeter to check if nothing is faulty.
@@ -151,9 +152,41 @@ Now look at how big the numbers are, squeeze the pompom that connected to the Te
 What is the number it gives when you touch nothing? Where does it change to when you do touch it? What is the line it goes over, change the 30 behind "touchValue > ..." to that number.
 If while playing around with your hardware this baseline changes, you can always test it like this again and change the threshold number.
 
-After doing this, put everything under "VALUE TEST" in comment again by selecting lines 38-41 and pressing _**Ctrl+/**_ or putting "//" in front of the lines. **Make sure to close the Serial monitor when you are done with it!**
+After doing this, put everything under "VALUE TEST" in comment again by selecting lines 38-41 and pressing _**Ctrl+/**_ or putting "//" in front of the lines. Now upload it again by pressing the button on the teensy to bring it into programming mode and clicking ➡️ in Arduino IDE.
+
+**Make sure to close the Serial monitor when you are done with it!**
 
 ### Opening and running Max 8
+
+Make your way back to the UNZIPPED map
+
+> Open **"PompomTeensy > PompomTeensy.maxpat"**
+
+You should see the wonderful colours of the Max patch. But don't be overwelmed, i'll show you where everything is!
+The Max Patch (what you see now) contains lots of comments to show you through the process.
+
+**View reminders before we start**
+> Make sure the teensy is still connected and you've uploaded the code with the "VALUE TEST" code commented with "//"
+> Make sure you've closed the Serial monitor in Arduino IDE
+> Go to _**Options > Audio Status...**_ and choose your output (and input device)
+
+Time to set up our Max Code, we are almost done!!
+
+> Press "print" in the red box. Check the max console by clicking the hamburger menu/5 stacked lines on the right hand of the screen in Max 8.
+> Now check which port contains a Standard USB Device, change "j" to the letter in the "serial j 9600" box so that it corrisponds with that port.
+
+Now press the X/Toggle in the red box... You should see the butting on the bottom of the red box light up every 33 ms.
+**if not?**
+- Check if the Serial monitor in Arduino IDE is still open, close it!
+- Check if the code is uploaded correctly, after uploading change the letter in the "serial j 9600" box to the one that it shows when you press "print"
+
+*If everything is connected correctly, you should be able to see the number in the orange box change when you squeeze the pompom*
+Follow the comment on the Max sheet and play around!
+
+# ✅ Questions?
+If you can't figure out a specific part, or you have feedback for us, don't be afraid to contact Lelah at:
+- LvanEijnsbergen@outlook.com
+for all your questions!
 
 
 

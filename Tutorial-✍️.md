@@ -120,6 +120,8 @@ After the ZIP has downloaded, open the map and UNZIP it in a place on your devic
 
 You should now see code, the basis of reality, the fabric of space and time...
 
+***
+
 ### Open TeensyDuino Code
 
 Now that you've opened the code and have the hardware ready, we can test the system and see if it's ready for our wonderful sounds.
@@ -132,6 +134,8 @@ If you don't see them as an option, make sure your USB is connected and make sur
 > Then Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
 
 > *Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.
+
+***
 
 ### Testing the hardware & code
 
@@ -155,6 +159,8 @@ If while playing around with your hardware this baseline changes, you can always
 After doing this, put everything under "VALUE TEST" in comment again by selecting lines 38-41 and pressing _**Ctrl+/**_ or putting "//" in front of the lines. Now upload it again by pressing the button on the teensy to bring it into programming mode and clicking ➡️ in Arduino IDE.
 
 **Make sure to close the Serial monitor when you are done with it!**
+
+***
 
 ### Opening and running Max 8
 

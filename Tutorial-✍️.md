@@ -2,9 +2,13 @@ This page is for a tutorial on how to put together the artefacts we created
 # How to put this together
 
 **1️⃣ Making a Pompom**
+
 **2️⃣ Making the Teensy-Circuit**
+
 **3️⃣ Setting up TeensyDuino**
+
 **4️⃣ Downloading and running the code**
+
 
 # What you need to prepare:
 

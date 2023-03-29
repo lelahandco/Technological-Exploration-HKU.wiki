@@ -83,14 +83,14 @@ Sew and attach conductive thread (non-resistance) to the left and right sides of
 ![14](https://user-images.githubusercontent.com/87419398/228300486-ef6ceba4-0025-4871-b385-b9a0ef3a492a.jpg)
 
 
-## Teensy-Circuit
+## 2️⃣ Teensy-Circuit
 
 ![Teensy circuit](https://user-images.githubusercontent.com/87419398/228326723-727b4669-7519-4bd9-965e-bfd06880e177.png)
 
 Resistance Measurement.
 Connect the two lines from a pompom to the circuit. 
 
-## TeensyDuino
+## 3️⃣ TeensyDuino
 
 After making your own e-textile pompom & setting up the hardware circuit as shown above, we can start with setting up the software part of this build.
 Let's start with downloading the first coding program we'll need: 
@@ -102,5 +102,21 @@ Arduino IDE is a program where we can code for different microcomputers like the
 > Follow this short tutorial for the full setup: [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
 
 Have you been able to run the "Blink" program? Amazing! Then it's time for our next step.
+
+_Make sure that you've downloaded max 8 as well, you can [Try it for free for 30 days](https://cycling74.com/downloads)_
+
+## 4️⃣ Downloading and running the code
+
+Coding can seem daunting, but don't you worry, most of the work is done for you! :)
+
+> Open the [Code page of the GitHub](https://github.com/lelahandco/Technological-Exploration-HKU)
+
+Click on the green box that says: _**Code**_, then click on _**download ZIP**_
+
+After the ZIP has downloaded, open the map and UNZIP it in a place on your device (wherever you like!)
+
+> Open **"PompomTeensy.ino"** with the Arduino IDE
+
+You should now see code, the basis of reality, the fabric of space and time...
 
 

@@ -120,24 +120,33 @@ After the ZIP has downloaded, open the map and UNZIP it in a place on your devic
 
 You should now see code, the basis of reality, the fabric of space and time...
 
-### Testing hardware & TeensyDuino Code
+### Open TeensyDuino Code
 
 Now that you've opened the code and have the hardware ready, we can test the system and see if it's ready for our wonderful sounds.
 Connect the Teensy to your device via USB
 
-In Arduino IDE, make sure that under _**Tools > Board**_ & _**Tools > Port**_ the teensy is connected. If you don't see them as an option, make sure your USB is connected and make sure you've followed [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
+> In Arduino IDE, make sure that under _**Tools > Board**_ & _**Tools > Port**_ the teensy is connected. 
+If you don't see them as an option, make sure your USB is connected and make sure you've followed [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
 
-Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code. Now Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
+> Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code. 
+> Then Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
 
-*Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.
+> *Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.
+
+### Testing the hardware & code
 
 Now that we've uploaded the code, let's see what values we are getting from our pompom!
 
-In Arduino IDE, open _**Tools > Serial Monitor**_ or press _**Ctrl+Shift+M**_
+> In Arduino IDE, open _**Tools > Serial Monitor**_ or press _**Ctrl+Shift+M**_
 See the numbers flying through the screen?? that's good!
 
 Now look at how big the numbers are, squeeze the pompom that connected to the Teensy Circut, does the number change? GOOD!
-Does it not? Check if everything is connected (in the right place).
+*Do the numbers not change when you squeeze the pompom? Check if everything is connected (in the right place).* If that doesn't seem to be the problem, test your pompom, cables and teensy with a multimeter to check if nothing is faulty.
+
+> Corrispond the numbers you are getting with the code under "VALUE OUTPUT"
+
+What is the number it gives when you touch nothing? Where does it change to when you do touch it? What is the line it goes over, change the 30 behind "touchValue > ..." to that number.
+If while playing around with your hardware this baseline changes, you can always test it like this again and change the threshold number
 
 
 

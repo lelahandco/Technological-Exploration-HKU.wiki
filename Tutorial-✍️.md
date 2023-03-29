@@ -128,7 +128,7 @@ Connect the Teensy to your device via USB
 > In Arduino IDE, make sure that under _**Tools > Board**_ & _**Tools > Port**_ the teensy is connected. 
 If you don't see them as an option, make sure your USB is connected and make sure you've followed [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
 
-> Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code. 
+> Now, uncomment the code under "VALUE TEST" by deleting the slashes "//" before the code (Select lines 38-41 and press _**Ctrl+/**_
 > Then Verify the code by pressing ✅ in the upper-left corner, and then we can upload the code on to the teensy.
 
 > *Press the button on the teensy to put it in programmer mode* and then press ➡️ in the upper-left corner of Arduino IDE to upload the code. You should see a loading bar, give it a minute.
@@ -138,15 +138,24 @@ If you don't see them as an option, make sure your USB is connected and make sur
 Now that we've uploaded the code, let's see what values we are getting from our pompom!
 
 > In Arduino IDE, open _**Tools > Serial Monitor**_ or press _**Ctrl+Shift+M**_
-See the numbers flying through the screen?? that's good!
+See the numbers flying through the screen?? That's good!
 
-Now look at how big the numbers are, squeeze the pompom that connected to the Teensy Circut, does the number change? GOOD!
-*Do the numbers not change when you squeeze the pompom? Check if everything is connected (in the right place).* If that doesn't seem to be the problem, test your pompom, cables and teensy with a multimeter to check if nothing is faulty.
+Now look at how big the numbers are, squeeze the pompom that connected to the Teensy Circuit, does the number change? GOOD!
+*Do the numbers not change when you squeeze the pompom? *
+- Sometimes e-textiles can be not 100% reliable, if the number seems to hang high, touch the pompom and move it around to bring it back
+- Check if everything is connected (in the right place).* 
+- If that doesn't seem to be the problem, test your pompom, cables and teensy with a multimeter to check if nothing is faulty.
 
 > Corrispond the numbers you are getting with the code under "VALUE OUTPUT"
 
 What is the number it gives when you touch nothing? Where does it change to when you do touch it? What is the line it goes over, change the 30 behind "touchValue > ..." to that number.
-If while playing around with your hardware this baseline changes, you can always test it like this again and change the threshold number
+If while playing around with your hardware this baseline changes, you can always test it like this again and change the threshold number.
+
+After doing this, put everything under "VALUE TEST" in comment again by selecting lines 38-41 and pressing _**Ctrl+/**_ or putting "//" in front of the lines. **Make sure to close the Serial monitor when you are done with it!**
+
+### Opening and running Max 8
+
+
 
 
 

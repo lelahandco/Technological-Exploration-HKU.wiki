@@ -172,22 +172,23 @@ You should see the wonderful colours of the Max patch. But don't be overwelmed, 
 The Max Patch (what you see now) contains lots of comments to show you through the process.
 
 **View reminders before we start**
-> Make sure the teensy is still connected and you've uploaded the code with the "VALUE TEST" code commented with "//"
+> Make sure the teensy is still connected and you've uploaded the code with the _**"VALUE TEST"**_ code commented with "//"
 > Make sure you've closed the Serial monitor in Arduino IDE
 > Go to _**Options > Audio Status...**_ and choose your output (and input device)
 
 Time to set up our Max Code, we are almost done!!
 
 > Press "print" in the red box. Check the max console by clicking the hamburger menu/5 stacked lines on the right hand of the screen in Max 8.
-> Now check which port contains a Standard USB Device, change "j" to the letter in the "serial j 9600" box so that it corrisponds with that port.
+> Now check which port contains a Standard USB Device, change "j" to the letter in the _**"serial j 9600"**_ box so that it corrisponds with that port.
 
 Now press the X/Toggle in the red box... You should see the butting on the bottom of the red box light up every 33 ms.
 **if not?**
 - Check if the Serial monitor in Arduino IDE is still open, close it!
 - Check if the code is uploaded correctly, after uploading change the letter in the "serial j 9600" box to the one that it shows when you press "print"
 
-*If everything is connected correctly, you should be able to see the number in the orange box change when you squeeze the pompom*
-Follow the comment on the Max sheet and play around!
+**If everything is connected correctly, you should be able to see the number in the orange box change when you squeeze the pompom**
+
+Follow the comments on the Max sheet and play around!
 
 # ✅ Questions?
 If you can't figure out a specific part, or you have feedback for us, don't be afraid to contact Lelah at:

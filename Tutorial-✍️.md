@@ -51,6 +51,7 @@ and a pompom maker.
 
 
 > ❗Tips
+> - You can buy E-textiles from [Bart Francis](https://www.bart-francis.be/nl/etextile-high-tech-garen-co/g-128)
 > - Download the 3d model code from here: [Parametric Pompom Maker](https://www.thingiverse.com/thing:2749511).
 > Import it with [Cura](https://www.createeducation.com/software/cura/) to 3d print it.
 > - To customize the size and shape, use [OpenSCAD](https://openscad.org/).

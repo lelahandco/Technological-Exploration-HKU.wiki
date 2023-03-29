@@ -1,6 +1,8 @@
 This page is for a tutorial on how to put together the artefacts we created
 # How to put this together
 
+**0️⃣ What you need to prepare**
+
 **1️⃣ Making a Pompom**
 
 **2️⃣ Making the Teensy-Circuit**

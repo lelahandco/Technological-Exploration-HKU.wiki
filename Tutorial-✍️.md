@@ -1,9 +1,14 @@
-This page is for a tutorial on how to put together the artifacts we created
+This page is for a tutorial on how to put together the artefacts we created
 # How to put this together
 
+**1️⃣ Making a Pompom**
+**2️⃣ Making the Teensy-Circuit**
+**3️⃣ Setting up TeensyDuino**
+**4️⃣ Downloading and running the code**
 
 # What you need to prepare:
 
+**Hardware**
 - Teensy 
 - 1K Ohm resistor
 - Breadboard
@@ -15,9 +20,15 @@ This page is for a tutorial on how to put together the artifacts we created
 - Thread and needle (X conductive)
 - Pieces of Leftover Cloth
 
+**Software** (explanation  how to download in **step 3**) 
+- [Max 8](https://cycling74.com/downloads)
+- [Arduino IDE](https://www.arduino.cc/en/software)
+- Teensy Loader
+
+
 # Step-by-step Tutorial
 
-## Making a Pompom
+## 1️⃣ Making a Pompom
 
 <b>01</b> 
 
@@ -82,4 +93,8 @@ Let's start with downloading the first coding program we'll need:
 
 Arduino IDE is a program where we can code for different microcomputers like the Arduino or **Teensy**! After downloading Arduino IDE we can set it up for use with our teensy:
 
-> Follow this short tutorial for the full setup [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html)
+> Follow this short tutorial for the full setup: [Tutorial 1: Software Setup](https://www.pjrc.com/teensy/tutorial.html).
+
+Have you been able to run the "Blink" program? Amazing! Then it's time for our next step.
+
+
